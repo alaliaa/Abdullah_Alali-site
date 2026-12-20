@@ -19,7 +19,7 @@ social:
     link: /#contact
   - icon: graduation-cap
     icon_pack: fas
-    link: https://scholar.google.com/citations?user=osaOgIwAAAAJ&hl=en
+    link: https://scholar.google.com/citations?user=bhJd_FwAAAAJ&hl=en
   - icon: github
     icon_pack: fab
     link: https://github.com/alaliaa
