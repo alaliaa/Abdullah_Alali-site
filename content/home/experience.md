@@ -14,6 +14,7 @@ experience:
   - title: Lead Data Scientist
     company: Maaden
     company_url: https://www.maaden.com/
+    company_logo: maaden
     location: Riyadh, Saudi Arabia
     date_start: 2026-07-01
     date_end: ""
