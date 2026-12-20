@@ -58,4 +58,4 @@ Before Maaden, I was a Data Scientist at **CNTXT** (2024–2026), where I took A
 
 I received my Ph.D. in Earth Science and Engineering (Machine Learning Track) from **King Abdullah University of Science and Technology (KAUST)** in 2023 under the supervision of Tariq Alkhalifah. My dissertation, *"Advances in Deep Learning for Geophysical Challenges: 4D Seismic Processing and Salt Inversion"*, received the **Best Ph.D. Thesis award** in the Earth Science department. During my studies I interned at **SLB** as a Research Scientist and at **Saudi Aramco** as a Machine Learning Engineer, and I won the **EAGE Explainable AI Hackathon** and the **KAUST GPU Hackathon**.
 
-I enjoy mentoring and teaching: I have mentored teams at AI hackathons and industry mentorship programs and served as a teaching assistant for graduate geophysics and machine learning courses.
+I am passionate about leveraging deep learning expertise in data science, with a particular interest in Generative AI applications and AI agent development for industrial applications.
