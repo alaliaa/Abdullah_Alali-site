@@ -1,6 +1,6 @@
 ---
 title: Abdullah Alali
-role: Ph.D. Data Scientist
+role: Lead Data Scientist
 avatar_filename: avatar.png
 bio: ""
 interests:
@@ -10,6 +10,8 @@ interests:
   - AI Agents
   - Large Language Models (LLMs)
   - MLOps/LLMOps
+  - AI Agent Evaluation
+  - Computer Vision
   - Subsurface Imaging
 social:
   - icon: envelope
@@ -23,13 +25,13 @@ social:
     link: https://github.com/alaliaa
   - icon: linkedin
     icon_pack: fab
-    link: https://www.linkedin.com/in/abdullah-alali-a52588b8/
+    link: https://www.linkedin.com/in/abdullah-alali-ph-d-a52588b8/
   - icon: researchgate
     icon_pack: fab
     link: https://www.researchgate.net/profile/Abdullah-Alali-3
 organizations:
-  - name: CNTXT
-    url: https://www.cntxt.com/
+  - name: Maaden
+    url: https://www.maaden.com/
 education:
   courses:
     - course: PhD in Earth Science and Engineering (Machine Learning Track)
@@ -41,16 +43,19 @@ education:
     - course: BSc in Geophysics
       institution: King Fahd University of Petroleum and Minerals (KFUPM), Dhahran, Saudi Arabia
       year: 2016
+    - course: International Exchange Program (KFUPM)
+      institution: Colorado School of Mines, Golden, USA
+      year: 2014
 superuser: true
 last_name: Alali
 highlight_name: true
 first_name: Abdullah
 email: a.alali.phd@gmail.com
 ---
-I am a **Ph.D. Data Scientist** skilled in developing cutting-edge **machine learning models** to solve technical challenges. Currently, I work at **CNTXT** as a Data Scientist, where I lead the development of AI capabilities with a focus on **Generative AI** for the InSafe product. My responsibilities include architecting advanced **Retrieval-Augmented Generation (RAG)** systems and developing **AI agents** using frameworks such as Langchain, Llamaindex, and CrewAI.
+I am a **Ph.D.-trained Lead Data Scientist** building end-to-end AI solutions, from problem scoping and evaluation to production. I currently work at **Maaden** in Riyadh, where I lead the scoping of AI use cases with stakeholders and build **evaluation pipelines for AI agents**, curating golden datasets and designing task-specific metrics using **Azure AI Foundry** and **MLflow on Databricks**.
 
-I received my Ph.D. in Earth Science and Engineering (Machine Learning Track) from King Abdullah University of Science and Technology (KAUST) in 2023, where my dissertation focused on "Advances of deep learning in geophysical challenges: 4D seismic processing and salt inversion" under the supervision of Tariq Alkhalifah. I have experience applying complex AI/ML models, including CNNs and temporal networks, to challenging data analysis problems, particularly in subsurface imaging and monitoring. 
+Before Maaden, I was a Data Scientist at **CNTXT** (2024–2026), where I took AI capabilities from ideation and proof of concept to production. I architected **Retrieval-Augmented Generation (RAG)** systems with evaluation frameworks to reduce hallucinations, orchestrated **multi-agent systems** with LangChain, CrewAI, n8n, and Google ADK, fine-tuned **computer vision** models (YOLO, Grounding DINO, OWLv2) for industrial symbol detection, and set up **LLMOps** foundations (CI/CD and observability for production agents) for the InSafe industrial safety product.
 
-My professional experience includes roles at SLB as a Research Engineer and at Saudi Aramco as a Machine Learning Engineer, where I developed ML models for geophysical applications. I have also served as a Teaching Assistant at KAUST, enhancing student understanding of complex graduate-level geophysics concepts.
+I received my Ph.D. in Earth Science and Engineering (Machine Learning Track) from **King Abdullah University of Science and Technology (KAUST)** in 2023 under the supervision of Tariq Alkhalifah. My dissertation, *"Advances in Deep Learning for Geophysical Challenges: 4D Seismic Processing and Salt Inversion"*, received the **Best Ph.D. Thesis award** in the Earth Science department. During my studies I interned at **SLB** as a Research Scientist and at **Saudi Aramco** as a Machine Learning Engineer, and I won the **EAGE Explainable AI Hackathon** and the **KAUST GPU Hackathon**.
 
-I am passionate about leveraging deep learning expertise in data science, with a particular interest in Generative AI applications and AI agent development for industrial applications.
+I enjoy mentoring and teaching: I have mentored teams at AI hackathons and industry mentorship programs and served as a teaching assistant for graduate geophysics and machine learning courses.

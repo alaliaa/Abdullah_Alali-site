@@ -24,26 +24,42 @@ date_format: Jan 2006
 #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 #   Logos can be added in SVG format to your media/icons/brands folder, named accordingly to the brand (lowercase and replacing spaces with underscores). For example, add a logo for an organization named “My Brand” as media/icons/brands/my_brand.svg. Three popular Accomplishment brands are included automatically to help you get started.
 item:
-  - title: The best in show award in the 83rd EAGE annual meeting explainable AI hackathon
-    certificate_url: 
+  - title: 'Generative AI with Large Language Models'
+    certificate_url: ''
+    date_end: ''
+    date_start: '2024-01-01'
+    description: ''
+    organization: Coursera
+    organization_url: https://www.coursera.org/learn/generative-ai-with-llms
+    url: ''
+  - title: Best Ph.D. Thesis Award
+    certificate_url: ''
+    date_end: ''
+    date_start: '2023-12-01'
+    description: 'Best Ph.D. thesis in the Earth Science department at KAUST for "Advances in Deep Learning for Geophysical Challenges: 4D Seismic Processing and Salt Inversion".'
+    organization: KAUST
+    organization_url: https://pse.kaust.edu.sa/
+    url: ''
+  - title: Winner, Explainable AI Hackathon, 83rd EAGE Annual Conference
+    certificate_url: ''
     date_end: ''
     date_start: '2022-06-06'
     organization: EAGE
     organization_url: https://eage.org/
     url: ''
-    description: |2- 
-        * Designed AI interpretable models for geoscience problems. 
-        * A youtube interview is available [here](https://www.youtube.com/watch?v=AsOCNFj60CE). 
-        * The github repository containing the work: [click here](https://github.com/EAGE-Annual-Hackathon).
-  - title: The dean’s award in the Earth science program at KAUST
+    description: |2-
+        * Designed interpretable AI models for geoscience problems.
+        * A YouTube interview is available [here](https://www.youtube.com/watch?v=AsOCNFj60CE).
+        * The GitHub repository containing the work: [click here](https://github.com/EAGE-Annual-Hackathon).
+  - title: Dean’s Award for Outstanding Students, Earth Science Program
     certificate_url: https://drive.google.com/file/d/1LnaotwVcSueBkuZIeFBuRqNGZZ0KhL_n/view?usp=sharing
     date_end: ''
     date_start: '2022-05-17'
-    description: 'The dean’s award in the Earth science program at KAUST is given to the outstanding PhD candidates.'
+    description: 'Awarded to outstanding Ph.D. candidates in the Earth Science program at KAUST.'
     organization: KAUST-PSE
     organization_url: https://pse.kaust.edu.sa/
     url: ''
-  - title: Fundamentals of deep learning for multi-GPUs
+  - title: Fundamentals of Deep Learning for Multi-GPU
     certificate_url: https://drive.google.com/file/d/1l-dFAewOpd-PzmCgvhKuLR9ycFZSHkUE/view?usp=sharing
     date_end: ''
     date_start: '2021-09-24'
@@ -51,15 +67,23 @@ item:
     organization: NVIDIA
     organization_url: https://www.nvidia.com/en-us/
     url: ''
-  - title: KAUST GPU hackathon for accelerating scientific application
-    certificate_url: 
+  - title: '"Artificially Intelligent Earth" Workshop'
+    certificate_url: ''
+    date_end: ''
+    date_start: '2021-01-01'
+    description: 'Certificate of participation, Oman.'
+    organization: Workshop participation
+    organization_url: ''
+    url: ''
+  - title: 1st Place, KAUST GPU Hackathon
+    certificate_url: ''
     date_end: ''
     date_start: '2020-09-24'
-    description: 'The 1st place award in KAUST GPU hackathon for accelerating scientific application'
-    organization: KAUST supercomputer lab
+    description: 'First place in the KAUST GPU hackathon for accelerating scientific applications.'
+    organization: KAUST Supercomputing Lab
     organization_url: https://www.hpc.kaust.edu.sa/
     url: ''
-  - title: Fundamentals of deep learning for computer vision
+  - title: Fundamentals of Deep Learning for Computer Vision
     certificate_url: https://drive.google.com/file/d/1TOjUL8YOHaucsNrx3eY3f4s-ksctUS-e/view?usp=sharing
     date_end: ''
     date_start: '2019-04-22'
@@ -67,9 +91,6 @@ item:
     organization: NVIDIA
     organization_url: https://www.nvidia.com/en-us/
     url: ''
-
-
-
 
 design:
   columns: '2'

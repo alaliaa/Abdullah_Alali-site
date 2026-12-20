@@ -17,7 +17,7 @@ content:
   phone: +966 564859922
   appointment_url: 
   directions:
-  email: a.alali.phd@gmail.com 
+  email: a.alali.phd@gmail.com
   address:
     street: ""
     city: Riyadh
@@ -25,10 +25,6 @@ content:
     postcode: ""
     country: "Saudi Arabia"
     country_code: "KSA"
-coordinates:
-  latitude: '37.4275'
-  longitude: '-122.1697'
-  email: a.alali.phd@gmail.com
 design:
   columns: "2"
 ---

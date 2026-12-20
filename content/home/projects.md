@@ -2,9 +2,9 @@
 widget: portfolio
 widget_id: Projects
 headless: true
-weight: 50
+weight: 35
 title: Projects
-active: false
+active: true
 subtitle: ""
 content:
   page_type: project
@@ -12,12 +12,12 @@ content:
   filter_button:
     - name: All
       tag: "*"
-    - name: Deep Learning
-      tag: Deep Learning
-    - name: Other
-      tag: Demo
+    - name: Generative AI
+      tag: Generative AI
+    - name: Geoscience
+      tag: Geoscience
 design:
-  columns: "1"
-  view: showcase
+  columns: "2"
+  view: compact
   flip_alt_rows: false
 ---
