@@ -2,7 +2,7 @@
 widget: features
 widget_id: Skills
 headless: true
-weight: 55
+weight: 68
 title: Technical Skills
 subtitle: null
 active: true

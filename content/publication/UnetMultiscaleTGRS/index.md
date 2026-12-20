@@ -16,6 +16,6 @@ featured: true
 url_pdf: ''
 url_code: ''
 url_source: ''
-projects: [salt-body-imaging]
+projects: []
 slides: ""
 ---
